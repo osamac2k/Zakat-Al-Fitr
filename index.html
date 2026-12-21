@@ -12,7 +12,8 @@
 <script>
 'use strict';
 const SUPABASE_URL='https://eytgwrphtlgnguldltrk.supabase.co';
-const SUPABASE_KEY='sb_publishable_-8nkqdFo62m1GmctzGr2_w_NU0dADNp';
+const SUPABASE_KEY =
+    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV5dGd3cnBodGxnbmd1bGRsdHJrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc4NDMyNTQsImV4cCI6MjExMzQxOTI1NH0.LXsBcs61SvI7rDX7kbWrzPZYTtXHvZkWq0e6V0sXl4s";
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id);let season=null,role=null;
 const fmt=n=>Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2});
